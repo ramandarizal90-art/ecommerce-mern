@@ -87,7 +87,7 @@ const Register = () => {
               required
             />
 
-            <button type="submit">Submit</button>
+            <button type="submit">Resgiter</button>
           </div>
         </form>
       </div>
